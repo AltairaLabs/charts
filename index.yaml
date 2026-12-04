@@ -5,8 +5,80 @@ entries:
       artifacthub.io/license: LicenseRef-Omnia-Commercial-1.0
       artifacthub.io/prerelease: "true"
     apiVersion: v2
+    appVersion: 0.9.0-beta.24
+    created: "2026-12-04T19:47:44.76736673Z"
+    dependencies:
+    - alias: dev
+      condition: dev.enabled
+      name: omnia-dev
+      repository: ""
+      version: 0.1.0
+    - condition: prometheus.enabled
+      name: prometheus
+      repository: https://prometheus-community.github.io/helm-charts
+      version: ~27.0
+    - condition: grafana.enabled
+      name: grafana
+      repository: https://grafana.github.io/helm-charts
+      version: ~10.0
+    - condition: loki.enabled
+      name: loki
+      repository: https://grafana.github.io/helm-charts
+      version: ~6.0
+    - condition: alloy.enabled
+      name: alloy
+      repository: https://grafana.github.io/helm-charts
+      version: ~0.10
+    - condition: tempo.enabled
+      name: tempo
+      repository: https://grafana.github.io/helm-charts
+      version: ~1.24
+    - condition: keda.enabled
+      name: keda
+      repository: https://kedacore.github.io/charts
+      version: ~2.18
+    - condition: keda-add-ons-http.enabled
+      name: keda-add-ons-http
+      repository: https://kedacore.github.io/charts
+      version: 0.16.0
+    - condition: mediaStore.enabled
+      name: seaweedfs
+      repository: https://seaweedfs.github.io/seaweedfs/helm
+      version: 4.56.0
+    - alias: nfscsi
+      condition: nfs.csiDriver.enabled
+      name: csi-driver-nfs
+      repository: https://raw.githubusercontent.com/kubernetes-csi/csi-driver-nfs/master/charts
+      version: ~4.9
+    description: A Helm chart for deploying Omnia - Kubernetes operator for AI agent
+      orchestration
+    digest: 2882b657aed938921fccd52aa7b35c4aa217964c2fdbd7b3545cd7d139bb8e93
+    home: https://github.com/AltairaLabs/Omnia
+    keywords:
+    - kubernetes
+    - operator
+    - ai
+    - agents
+    - llm
+    - promptkit
+    - gateway-api
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - name: AltairaLabs
+      url: https://github.com/AltairaLabs
+    name: omnia
+    sources:
+    - https://github.com/AltairaLabs/Omnia
+    type: application
+    urls:
+    - https://charts.altairalabs.ai/omnia-0.9.0-beta.24.tgz
+    version: 0.9.0-beta.24
+  - annotations:
+      artifacthub.io/license: LicenseRef-Omnia-Commercial-1.0
+      artifacthub.io/prerelease: "true"
+    apiVersion: v2
     appVersion: 0.9.0-beta.23
-    created: "2026-11-09T19:43:57.185081755Z"
+    created: "2026-12-04T19:47:44.725337321Z"
     dependencies:
     - alias: dev
       condition: dev.enabled
@@ -74,7 +146,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.22
-    created: "2026-11-09T19:43:57.154783426Z"
+    created: "2026-12-04T19:47:44.686830063Z"
     dependencies:
     - alias: dev
       condition: dev.enabled
@@ -138,7 +210,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.21
-    created: "2026-11-09T19:43:57.127068498Z"
+    created: "2026-12-04T19:47:44.6491544Z"
     dependencies:
     - alias: dev
       condition: dev.enabled
@@ -202,7 +274,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.20
-    created: "2026-11-09T19:43:57.099099871Z"
+    created: "2026-12-04T19:47:44.598431007Z"
     dependencies:
     - alias: dev
       condition: dev.enabled
@@ -266,7 +338,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.19
-    created: "2026-11-09T19:43:57.0388154Z"
+    created: "2026-12-04T19:47:44.528803665Z"
     dependencies:
     - alias: dev
       condition: dev.enabled
@@ -330,7 +402,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.18
-    created: "2026-11-09T19:43:56.999129248Z"
+    created: "2026-12-04T19:47:44.497315208Z"
     dependencies:
     - condition: enterprise.enabled
       name: omnia-ee-crds
@@ -398,7 +470,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.17
-    created: "2026-11-09T19:43:56.961318536Z"
+    created: "2026-12-04T19:47:44.462521577Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -457,7 +529,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.16
-    created: "2026-11-09T19:43:56.935685337Z"
+    created: "2026-12-04T19:47:44.428223969Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -520,7 +592,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.15
-    created: "2026-11-09T19:43:56.902534418Z"
+    created: "2026-12-04T19:47:44.379861535Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -583,7 +655,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.13
-    created: "2026-11-09T19:43:56.869203249Z"
+    created: "2026-12-04T19:47:44.335635704Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -646,7 +718,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.9
-    created: "2026-11-09T19:43:57.324048136Z"
+    created: "2026-12-04T19:47:44.916604483Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -709,7 +781,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.8
-    created: "2026-11-09T19:43:57.278908706Z"
+    created: "2026-12-04T19:47:44.876798207Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -772,7 +844,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.6
-    created: "2026-11-09T19:43:57.240328135Z"
+    created: "2026-12-04T19:47:44.836475316Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -835,7 +907,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.5
-    created: "2026-11-09T19:43:57.214292024Z"
+    created: "2026-12-04T19:47:44.801842626Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -898,7 +970,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.2
-    created: "2026-11-09T19:43:57.069987203Z"
+    created: "2026-12-04T19:47:44.563152299Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -961,7 +1033,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.1
-    created: "2026-11-09T19:43:56.837464336Z"
+    created: "2026-12-04T19:47:44.293099775Z"
     dependencies:
     - condition: prometheus.enabled
       name: prometheus
@@ -1028,8 +1100,39 @@ entries:
       omnia.altairalabs.ai/kind: blueprint
       omnia.altairalabs.ai/requires: '>=0.9.0'
     apiVersion: v2
+    appVersion: 0.9.0-beta.24
+    created: "2026-12-04T19:47:44.922412911Z"
+    description: The Arena builder agent as an Omnia module - a dashboard-only agent
+      that authors a PromptArena project inside a project-bound sandbox
+    digest: 3766910c7e8594b018cf1b7bfd0104623f4441ffb468a997e6ecaf87fbb3474b
+    home: https://github.com/AltairaLabs/Omnia
+    keywords:
+    - omnia
+    - omnia-module
+    - arena
+    - promptarena
+    - agents
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - name: AltairaLabs
+      url: https://github.com/AltairaLabs
+    name: omnia-arena-builder
+    sources:
+    - https://github.com/AltairaLabs/Omnia
+    type: application
+    urls:
+    - https://charts.altairalabs.ai/omnia-arena-builder-0.9.0-beta.24.tgz
+    version: 0.9.0-beta.24
+  - annotations:
+      artifacthub.io/license: LicenseRef-Omnia-Commercial-1.0
+      artifacthub.io/prerelease: "true"
+      omnia.altairalabs.ai/categories: arena,authoring
+      omnia.altairalabs.ai/docs: https://omnia.altairalabs.ai/docs/how-to/evaluation/install-the-builder/
+      omnia.altairalabs.ai/kind: blueprint
+      omnia.altairalabs.ai/requires: '>=0.9.0'
+    apiVersion: v2
     appVersion: 0.9.0-beta.23
-    created: "2026-11-09T19:43:57.327012217Z"
+    created: "2026-12-04T19:47:44.921243758Z"
     description: The Arena builder agent as an Omnia module - a dashboard-only agent
       that authors a PromptArena project inside a project-bound sandbox
     digest: 0fecfe8504eace3b5e9204346fe65d05526d41a389a64b49b2b49c1d498a2be6
@@ -1060,7 +1163,7 @@ entries:
       omnia.altairalabs.ai/requires: '>=0.9.0'
     apiVersion: v2
     appVersion: 0.9.0-beta.22
-    created: "2026-11-09T19:43:57.326271988Z"
+    created: "2026-12-04T19:47:44.920091491Z"
     description: The Arena builder agent as an Omnia module - a dashboard-only agent
       that authors a PromptArena project inside a project-bound sandbox
     digest: b1aa8707b73f49c18487a4cf0c9f2c12e5456a30ef1dca351de2476fbfb12334
@@ -1091,7 +1194,7 @@ entries:
       omnia.altairalabs.ai/requires: '>=0.9.0'
     apiVersion: v2
     appVersion: 0.9.0-beta.21
-    created: "2026-11-09T19:43:57.325543036Z"
+    created: "2026-12-04T19:47:44.918922438Z"
     description: The Arena builder agent as an Omnia module - a dashboard-only agent
       that authors a PromptArena project inside a project-bound sandbox
     digest: eae05c9338b9e266152458dc956476bbd5f71e7c7048aa00bda429eaae9f6226
@@ -1122,7 +1225,7 @@ entries:
       omnia.altairalabs.ai/requires: '>=0.9.0'
     apiVersion: v2
     appVersion: 0.9.0-beta.20
-    created: "2026-11-09T19:43:57.324789607Z"
+    created: "2026-12-04T19:47:44.917827887Z"
     description: The Arena builder agent as an Omnia module - a dashboard-only agent
       that authors a PromptArena project inside a project-bound sandbox
     digest: 7776c51e8455b823aeaf58a14d974a37507ee57951562fc930a3ccd937469420
@@ -1150,8 +1253,43 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/prerelease: "true"
     apiVersion: v2
+    appVersion: 0.9.0-beta.24
+    created: "2026-12-04T19:47:44.952156351Z"
+    description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
+      installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
+      never templated — so a schema change or a newly enabled enterprise.enabled simply
+      never reached an existing cluster, and nothing reported it. These are templates
+      in a separate release instead, which makes `helm upgrade` work. The three failures
+      that originally drove the CRDs into crds/ (#1796) are all artifacts of CRDs
+      sharing a release with custom resources OF those kinds: a separate release dissolves
+      the install-order and reinstall-ownership ones outright, and helm.sh/resource-policy=keep
+      on every CRD neutralises the uninstall cascade.'
+    digest: dec1d7e1c8e1fe49fb54a86091febd2df18db69a0a2481afed1d697be9d27343
+    home: https://github.com/AltairaLabs/Omnia
+    keywords:
+    - kubernetes
+    - crd
+    - operator
+    - ai
+    - agents
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - name: AltairaLabs
+      url: https://github.com/AltairaLabs
+    name: omnia-crds
+    sources:
+    - https://github.com/AltairaLabs/Omnia
+    type: application
+    urls:
+    - https://charts.altairalabs.ai/omnia-crds-0.9.0-beta.24.tgz
+    version: 0.9.0-beta.24
+  - annotations:
+      artifacthub.io/license: LicenseRef-Omnia-Commercial-1.0
+      artifacthub.io/operator: "true"
+      artifacthub.io/prerelease: "true"
+    apiVersion: v2
     appVersion: 0.9.0-beta.23
-    created: "2026-11-09T19:43:57.345480979Z"
+    created: "2026-12-04T19:47:44.945380423Z"
     description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
       installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
       never templated — so a schema change or a newly enabled enterprise.enabled simply
@@ -1186,7 +1324,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.22
-    created: "2026-11-09T19:43:57.341228241Z"
+    created: "2026-12-04T19:47:44.940106116Z"
     description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
       installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
       never templated — so a schema change or a newly enabled enterprise.enabled simply
@@ -1221,7 +1359,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.21
-    created: "2026-11-09T19:43:57.337027085Z"
+    created: "2026-12-04T19:47:44.934557187Z"
     description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
       installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
       never templated — so a schema change or a newly enabled enterprise.enabled simply
@@ -1256,7 +1394,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.20
-    created: "2026-11-09T19:43:57.333593696Z"
+    created: "2026-12-04T19:47:44.931127285Z"
     description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
       installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
       never templated — so a schema change or a newly enabled enterprise.enabled simply
@@ -1291,7 +1429,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.19
-    created: "2026-11-09T19:43:57.330391517Z"
+    created: "2026-12-04T19:47:44.926592397Z"
     description: 'CustomResourceDefinitions for Omnia, as their own release. Helm
       installs a chart''s crds/ directory on FIRST INSTALL ONLY — never on upgrade,
       never templated — so a schema change or a newly enabled enterprise.enabled simply
@@ -1326,7 +1464,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.9.0-beta.17
-    created: "2026-11-09T19:43:57.34734309Z"
+    created: "2026-12-04T19:47:44.953825824Z"
     description: Demo agents and providers for Omnia - showcasing vision, audio, and
       tool capabilities
     digest: fc765e19747e6d8675429f7523fdb6ab299ce6c85c31c42ba686c01299f9a738
@@ -1351,4 +1489,4 @@ entries:
     urls:
     - https://charts.altairalabs.ai/omnia-demos-0.9.0-beta.17.tgz
     version: 0.9.0-beta.17
-generated: "2026-11-09T19:43:56.807860603Z"
+generated: "2026-12-04T19:47:44.254339086Z"
